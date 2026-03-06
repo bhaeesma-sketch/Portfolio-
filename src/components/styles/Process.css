@@ -1,0 +1,144 @@
+.process-section {
+    margin: auto;
+    padding: 100px 0;
+}
+
+.process-container {
+    width: 100%;
+}
+
+.process-section h2 {
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+.process-section h2>span {
+    color: var(--accentColor);
+}
+
+.process-steps {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.process-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.process-line-fill {
+    width: 100%;
+    height: 0%;
+    background: linear-gradient(180deg, var(--accentColor), #6a1bff);
+    border-radius: 2px;
+}
+
+.process-step {
+    position: relative;
+    display: flex;
+    margin-bottom: 60px;
+    opacity: 0;
+}
+
+.step-left {
+    justify-content: flex-start;
+    padding-right: calc(50% + 30px);
+}
+
+.step-right {
+    justify-content: flex-end;
+    padding-left: calc(50% + 30px);
+}
+
+.process-dot {
+    position: absolute;
+    left: 50%;
+    top: 12px;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accentColor);
+    box-shadow: 0 0 8px rgba(168, 124, 255, 0.5);
+    z-index: 2;
+}
+
+.process-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 24px;
+    transition: border-color 0.3s;
+}
+
+.process-card:hover {
+    border-color: var(--accentColor);
+}
+
+.process-num {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accentColor);
+    letter-spacing: 2px;
+}
+
+.process-card h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 8px 0 10px;
+}
+
+.process-card p {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #b0adb3;
+    margin: 0;
+}
+
+@media only screen and (max-width: 1400px) {
+    .process-section h2 {
+        font-size: 50px;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .process-section h2 {
+        font-size: 40px;
+        margin-bottom: 50px;
+        text-align: left;
+    }
+
+    .process-steps {
+        max-width: 100%;
+    }
+
+    .process-line {
+        left: 0;
+        transform: none;
+    }
+
+    .process-dot {
+        left: 0;
+        transform: translateX(-50%);
+    }
+
+    .step-left,
+    .step-right {
+        padding-left: 30px;
+        padding-right: 0;
+        justify-content: flex-start;
+    }
+
+    .process-step {
+        margin-bottom: 40px;
+    }
+}

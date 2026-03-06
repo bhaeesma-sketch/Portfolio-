@@ -1,0 +1,108 @@
+.testimonials-section {
+    margin: auto;
+    padding: 100px 0;
+}
+
+.testimonials-container {
+    width: 100%;
+}
+
+.testimonials-section h2 {
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 60px;
+}
+
+.testimonials-section h2>span {
+    color: var(--accentColor);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.testimonial-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    padding: 32px 24px 28px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.testimonial-card:hover {
+    border-color: rgba(168, 124, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+.testimonial-quote {
+    font-size: 64px;
+    font-weight: 700;
+    color: var(--accentColor);
+    line-height: 1;
+    margin-bottom: -10px;
+    opacity: 0.4;
+}
+
+.testimonial-card p {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    color: #ccc;
+    margin: 0 0 24px;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.testimonial-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accentColor), #6a1bff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 16px;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.testimonial-author h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.testimonial-author span {
+    font-size: 12px;
+    color: #999;
+    font-weight: 300;
+}
+
+@media only screen and (max-width: 1400px) {
+    .testimonials-section h2 {
+        font-size: 50px;
+    }
+
+    .testimonial-card p {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-section h2 {
+        font-size: 40px;
+        margin-bottom: 40px;
+    }
+}

@@ -1,0 +1,42 @@
+.cursor-main {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background-color: #eae5ec;
+  border-radius: 50%;
+  top: -10px;
+  left: -10px;
+  mix-blend-mode: difference;
+  z-index: 9999999999999;
+  pointer-events: none;
+  transition: width 0.3s, height 0.3s, opacity 0.3s;
+}
+
+.cursor-magnetic {
+  width: 40px;
+  height: 40px;
+  top: -20px;
+  left: -20px;
+  opacity: 0.7;
+}
+
+.cursor-icons {
+  top: 10px;
+  left: 10px;
+  height: calc(var(--cursorH) - 20px);
+  transition: all 0.5s ease-out, height 0.5s ease-in-out;
+}
+
+.cursor-disable {
+  --size: 0px;
+}
+
+@media only screen and (min-width: 600px) {
+  .cursor-main {
+    --size: 50px;
+  }
+
+  .cursor-disable {
+    --size: 0px;
+  }
+}
